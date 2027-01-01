@@ -1,0 +1,7 @@
+cert6/foot_a0_s0.cert: lemma foot_a0_s0 (mf -2, mr 9.1): PROVED  leaves 87562, excluded 28094, rejected 0; premise squares 7229778, conclusion squares 7229778
+    exhaustive leaves 0 (0 points)
+cert7/foot_a1_s0.cert: lemma foot_a1_s0 (mf -2, mr 9.1): PROVED  leaves 87143, excluded 27535, rejected 0; premise squares 7229778, conclusion squares 7229778
+    exhaustive leaves 33 (528 points)
+cert_d03/foot_a0_s0.cert: lemma foot_a0_s0 (mf -0.3, mr 9.1): PROVED  leaves 1247328, excluded 219052, rejected 0; premise squares 6699172, conclusion squares 6699172
+    exhaustive leaves 0 (0 points)
+done

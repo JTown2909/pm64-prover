@@ -1,0 +1,3 @@
+7BB60 77480 7E9D0 7B440 collision npc npc_collision world/partners world/partner/lakilester 43F0 world/actions world/action/idle world/action/walk world/action/jump world/action/land world/action/misc world/action/spin world/action/hammer world/action/step_up world/action/slide world/action/spin_jump world/action/tornado_jump world/action/knockback world/action/hit_fire world/action/hit_lava
+world/surfaces input
+ os/guMtxXFMF os/guRotate sprite trigger

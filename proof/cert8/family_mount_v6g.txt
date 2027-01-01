@@ -1,0 +1,25 @@
+mount_v6g_t00 PROVED (tile)
+mount_v6g_t01 PROVED (tile)
+mount_v6g_t02 PROVED (tile)
+mount_v6g_t03 PROVED (tile)
+mount_v6g_t10 PROVED (tile)
+mount_v6g_t11 PROVED (25 sub-tiles)
+mount_v6g_t12 PROVED (tile)
+mount_v6g_t13 PROVED (tile)
+mount_v6g_t20 PROVED (25 sub-tiles)
+mount_v6g_t21 PROVED (tile)
+mount_v6g_t22 PROVED (tile)
+mount_v6g_t23 PROVED (tile)
+mount_v6g_t30 PROVED (25 sub-tiles)
+mount_v6g_t31 PROVED (tile)
+mount_v6g_t32 PROVED (tile)
+mount_v6g_t33 PROVED (tile)
+mount_v6g_t40 PROVED (tile)
+mount_v6g_t41 NOT covered: tile None, sub-tiles proved 23/25, missing ['s41', 's42']
+mount_v6g_t42 PROVED (tile)
+mount_v6g_t43 PROVED (tile)
+mount_v6g_t50 PROVED (tile)
+mount_v6g_t51 NOT covered: tile None, sub-tiles proved 23/25, missing ['s04', 's14']
+mount_v6g_t52 NOT covered: tile None, sub-tiles proved 23/25, missing ['s00', 's10']
+mount_v6g_t53 PROVED (tile)
+FAMILY mount_v6g: NOT COMPLETE

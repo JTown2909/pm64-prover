@@ -1,0 +1,10 @@
+import sys, re, ctypes as C; sys.path.insert(0, '@PM64_PROVER@/tools')
+from pmcore import *
+R = Rec('kzn_comm'); c = Core(); c.load(R.image(0), True)
+im = R.image(243); c.load(im, False); c.setup_partner(im)
+print('recorded input 243:', R.inputs[243], R.inputs[242])
+npc = c.lib.pmc_var_ptr(b'partnerNpc'); HOFF = int(re.search(r'\{"pos.x", (\d+), ', open(PM + 'host/fields.h').read().split('PMC_FIELDS_Npc[]')[1]).group(1))
+fl = (C.c_float * 3).from_address(npc + HOFF)
+c.step(4, 0, 0)
+for f in range(32): c.step(0, 0, 0)
+print(list(fl))

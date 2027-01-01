@@ -1,0 +1,4 @@
+mount_v6g_x0 L=69826 E=0 F=0 X=333 FAILlog=0
+mount_v6g_x1 L=70216 E=0 F=0 X=248 FAILlog=0
+mount_v6g_x2 L=68541 E=0 F=0 X=66 FAILlog=0
+mount_v6g_x3 L=8629 E=0 F=0 X=192 FAILlog=0

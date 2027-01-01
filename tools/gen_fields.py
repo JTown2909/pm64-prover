@@ -1,0 +1,99 @@
+"""Generate host/fields.h: flattened field tables (host offset, N64 offset, size, kind) for the decomp structs the core
+loads from / compares against emulator RAM.  Host layout = DWARF of the x86-64 build (build/*.o); N64 layout = DWARF
+of the o32-like 32-bit build (build/o32/*.o, 4-byte pointers, -malign-double, ABI alignment).  Members are matched by
+name path.  kind: 0 = scalar (byte-swap `size` bytes), 1 = pointer (translated by the loader), 2 = float (scalar, but
+compared as float bits), 3 = opaque (union/bitfield/mismatch: not converted, reported)."""
+import sys, json, os
+from elftools.elf.elffile import ELFFile
+P = '@PM64_PROVER@/'
+TYPES = ['PlayerStatus', 'CollisionStatus', 'PartnerStatus', 'PlayerData', 'PlayerSpinState', 'Npc', 'Camera', 'GameStatus',
+         'Collider', 'ColliderTriangle', 'ColliderBoundingBox', 'CollisionData', 'Entity', 'PlayerPathElement', 'Evt',
+         'OSContPad', 'Vec3f', 'HammerHitData', 'TweesterPhysics', 'Shadow', 'EntityBlueprint', 'WorldPartner', 'SpriteComponent', 'PlayerCurrentAnimInfo', 'SpriteAnimComponent', 'SpriteRasterCacheEntry']
+SRC = ['77480.o', '7B440.o', 'npc.o', 'collision.o', 'entity.o', 'world_partners.o', 'world_action_hammer.o', 'world_partner_lakilester.o', 'input.o', 'sprite.o']
+SIZES = {}
+def load_types(path):
+    out = {}
+    with open(path, 'rb') as f:
+        elf = ELFFile(f); dw = elf.get_dwarf_info()
+        for cu in dw.iter_CUs():
+            for die in cu.iter_DIEs():
+                if die.tag in ('DW_TAG_typedef', 'DW_TAG_structure_type') and 'DW_AT_name' in die.attributes:
+                    n = die.attributes['DW_AT_name'].value.decode()
+                    if n in TYPES and n not in out:
+                        t = die
+                        while t.tag == 'DW_TAG_typedef': t = t.get_DIE_from_attribute('DW_AT_type')
+                        if t.tag == 'DW_TAG_structure_type' and 'DW_AT_byte_size' in t.attributes:
+                            out[n] = flatten(t); SIZES.setdefault(path, {})[n] = t.attributes['DW_AT_byte_size'].value
+    return out
+def strip(t):
+    while t.tag in ('DW_TAG_typedef', 'DW_TAG_const_type', 'DW_TAG_volatile_type'):
+        if 'DW_AT_type' not in t.attributes: return None
+        t = t.get_DIE_from_attribute('DW_AT_type')
+    return t
+def tsize(t):
+    t = strip(t)
+    if t.tag == 'DW_TAG_array_type':
+        n = 1
+        for c in t.iter_children():
+            if c.tag == 'DW_TAG_subrange_type':
+                n *= (c.attributes['DW_AT_upper_bound'].value + 1) if 'DW_AT_upper_bound' in c.attributes else 0
+        return n * tsize(t.get_DIE_from_attribute('DW_AT_type'))
+    return t.attributes['DW_AT_byte_size'].value if 'DW_AT_byte_size' in t.attributes else 0
+def flatten(t, prefix='', base=0, out=None):
+    out = [] if out is None else out
+    t = strip(t)
+    if t is None: return out
+    if t.tag == 'DW_TAG_structure_type':
+        for m in t.iter_children():
+            if m.tag != 'DW_TAG_member': continue
+            name = m.attributes['DW_AT_name'].value.decode() if 'DW_AT_name' in m.attributes else '_anon%d' % m.offset
+            off = m.attributes['DW_AT_data_member_location'].value if 'DW_AT_data_member_location' in m.attributes else 0
+            if 'DW_AT_bit_size' in m.attributes:
+                out.append((prefix + name, base + off, tsize(m.get_DIE_from_attribute('DW_AT_type')), 3)); continue
+            flatten(m.get_DIE_from_attribute('DW_AT_type'), prefix + name + '.', base + off, out)
+        return out
+    name = prefix[:-1]
+    if t.tag == 'DW_TAG_array_type':
+        dims = [c.attributes['DW_AT_upper_bound'].value + 1 for c in t.iter_children()
+                if c.tag == 'DW_TAG_subrange_type' and 'DW_AT_upper_bound' in c.attributes]
+        et = t.get_DIE_from_attribute('DW_AT_type'); es = tsize(et)
+        import itertools
+        for k, idx in enumerate(itertools.product(*[range(d) for d in dims])):
+            flatten(et, name + ''.join('[%d]' % i for i in idx) + '.', base + k * es, out)
+        return out
+    if t.tag == 'DW_TAG_pointer_type': out.append((name, base, t.attributes['DW_AT_byte_size'].value, 1)); return out
+    if t.tag == 'DW_TAG_union_type':
+        out.append((name, base, t.attributes['DW_AT_byte_size'].value, 3)); return out
+    if t.tag == 'DW_TAG_base_type':
+        enc = t.attributes['DW_AT_encoding'].value
+        out.append((name, base, t.attributes['DW_AT_byte_size'].value, 2 if enc == 4 else 0)); return out
+    if t.tag == 'DW_TAG_enumeration_type': out.append((name, base, t.attributes['DW_AT_byte_size'].value, 0)); return out
+    out.append((name, base, tsize(t), 3)); return out
+host, n64 = {}, {}
+for s in SRC:
+    hp = P + 'build/' + s if os.path.exists(P + 'build/' + s) else P + 'build/o64/' + s   # o64/: host DWARF-only objects (not linked)
+    for k, v in load_types(hp).items(): host.setdefault(k, v)
+    for k, v in load_types(P + 'build/o32/' + s).items(): n64.setdefault(k, v)
+lines = ['// generated by tools/gen_fields.py -- do not edit', '#pragma once', '#include "pmc_fields.h"']
+summary = {}
+for T in TYPES:
+    if T not in host or T not in n64: print('missing type', T, T in host, T in n64); continue
+    nm = {f[0]: f for f in n64[T]}
+    rows = []
+    for (name, hoff, hsz, kind) in host[T]:
+        if name.startswith('_anon') or '._anon' in name: pass
+        f = nm.get(name)
+        if f is None: rows.append((name, hoff, 0, hsz, 3)); continue
+        k = kind
+        if kind != 1 and f[2] != hsz: k = 3
+        if kind == 1 and f[2] != 4: k = 3
+        rows.append((name, hoff, f[1], f[2] if kind == 1 else hsz, k))
+    lines.append('static const pmc_field PMC_FIELDS_%s[] = {' % T)
+    for r in rows: lines.append('    {"%s", %d, %d, %d, %d},' % r)
+    lines.append('    {0, 0, 0, 0, 0}};')
+    n64sz = [v[T] for k, v in SIZES.items() if '/o32/' in k and T in v][0]
+    lines.append('#define PMC_N64SIZE_%s %d' % (T, n64sz))
+    hs = max(x[1] + x[3] for x in host[T]); ns = max(x[1] + x[2] for x in n64[T])
+    summary[T] = dict(fields=len(rows), opaque=sum(1 for r in rows if r[4] == 3), ptr=sum(1 for r in rows if r[4] == 1), n64_size=hex(ns))
+open(P + 'host/fields.h', 'w').write('\n'.join(lines) + '\n')
+for k, v in summary.items(): print(k, v)

@@ -1,0 +1,81 @@
+--- a/include/PR/ultratypes.h
++++ b/include/PR/ultratypes.h
+@@ -36,22 +36,30 @@
+ 
+ typedef unsigned char			u8;	/* unsigned  8-bit */
+ typedef unsigned short			u16;	/* unsigned 16-bit */
+-typedef unsigned long			u32;	/* unsigned 32-bit */
++#ifdef PMCORE_HOST
++typedef unsigned int u32; /* pmcore: host LP64 fix */
++#else
++typedef unsigned long			u32;
++#endif	/* unsigned 32-bit */
+ typedef unsigned long long		u64;	/* unsigned 64-bit */
+ 
+ typedef signed char			s8;	/* signed  8-bit */
+ typedef short				s16;	/* signed 16-bit */
+-typedef long				s32;	/* signed 32-bit */
++#ifdef PMCORE_HOST
++typedef int s32; /* pmcore: host LP64 fix */
++#else
++typedef long				s32;
++#endif	/* signed 32-bit */
+ typedef long long			s64;	/* signed 64-bit */
+ 
+ typedef volatile unsigned char		vu8;	/* unsigned  8-bit */
+ typedef volatile unsigned short		vu16;	/* unsigned 16-bit */
+-typedef volatile unsigned long		vu32;	/* unsigned 32-bit */
++typedef volatile u32 vu32;	/* unsigned 32-bit */
+ typedef volatile unsigned long long	vu64;	/* unsigned 64-bit */
+ 
+ typedef volatile signed char		vs8;	/* signed  8-bit */
+ typedef volatile short			vs16;	/* signed 16-bit */
+-typedef volatile long			vs32;	/* signed 32-bit */
++typedef volatile s32 vs32;	/* signed 32-bit */
+ typedef volatile long long		vs64;	/* signed 64-bit */
+ 
+ typedef float				f32;	/* single prec floating point */
+--- a/include/evt.h
++++ b/include/evt.h
+@@ -4,7 +4,11 @@
+ #include "ultra64.h"
+ 
+ // Should be at least the width of a pointer i.e. intptr_t
++#ifdef PMCORE_HOST
++typedef long Bytecode; /* pmcore: must hold a host pointer (EVT scripts are not interpreted on host) */
++#else
+ typedef s32 Bytecode;
++#endif
+ 
+ enum {
+     EVT_OP_INTERNAL_FETCH,
+--- a/include/include_asm.h
++++ b/include/include_asm.h
+@@ -4,7 +4,10 @@
+ #define STRINGIFY_(x) #x
+ #define STRINGIFY(x) STRINGIFY_(x)
+ 
+-#if !defined(SPLAT) && !defined(__CTX__) && !defined(PERMUTER)
++#if defined(PMCORE_HOST) /* pmcore: no MIPS asm on host; asm-only functions stay undefined (link error if used) */
++#define INCLUDE_ASM(TYPE, FOLDER, NAME, ARGS...)
++#define INCLUDE_ASM_SHIFT(TYPE, FOLDER, NAME, ARGS...)
++#elif !defined(SPLAT) && !defined(__CTX__) && !defined(PERMUTER)
+ #ifndef INCLUDE_ASM
+ #define INCLUDE_ASM_INTERNAL(TYPE, BASE_FOLDER, FOLDER, NAME, ARGS...) \
+    __asm__( \
+--- a/include/npc.h
++++ b/include/npc.h
+@@ -1,3 +1,4 @@
++// pmcore: copy of decomp include/npc.h; only change: EnemyDetectVolume struct is named (host forward decl)
+ #ifndef _NPC_H_
+ #define _NPC_H_
+ 
+@@ -204,7 +205,7 @@
+ 
+ enum TerritoryShape { SHAPE_CYLINDER, SHAPE_RECT };
+ 
+-typedef struct {
++typedef struct EnemyDetectVolume {
+     /* 0x00 */ s32 skipPlayerDetectChance;
+     /* 0x04 */ enum TerritoryShape shape;
+     /* 0x08 */ s32 pointX;

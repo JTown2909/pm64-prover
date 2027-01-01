@@ -1,0 +1,4482 @@
+{
+"D_8010C9B0": {
+"addr": 2148584304,
+"size": 2,
+"file": "7E9D0",
+"sec": ".bss",
+"how": [
+[
+"us+delta(engine1 bss)",
+"D_8010C9B0"
+]
+]
+},
+"gWorldNpcList": {
+"addr": 2148132768,
+"size": 256,
+"file": "npc",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gNpcPlayerCollisionsEnabled"
+]
+]
+},
+"gBattleNpcList": {
+"addr": 2148133024,
+"size": 256,
+"file": "npc",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gNpcPlayerCollisionsEnabled"
+]
+]
+},
+"gCurrentNpcListPtr": {
+"addr": 2148133280,
+"size": 4,
+"file": "npc",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gNpcPlayerCollisionsEnabled"
+]
+]
+},
+"gNpcPlayerCollisionsEnabled": {
+"addr": 2148133284,
+"size": 1,
+"file": "npc",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gNpcPlayerCollisionsEnabled"
+]
+]
+},
+"wWattIdlePalettesAnim": {
+"addr": 2147974096,
+"size": 27,
+"file": "npc",
+"sec": ".data",
+"how": [
+[
+"us+delta(main)",
+"D_80077C0C"
+],
+[
+"us+delta(main)",
+"D_80077C10"
+]
+]
+},
+"D_80077C0C": {
+"addr": 2147974124,
+"size": 4,
+"file": "npc",
+"sec": ".data",
+"how": [
+[
+"us+delta(main)",
+"D_80077C0C"
+],
+[
+"us+delta(main)",
+"D_80077C10"
+]
+]
+},
+"D_80077C10": {
+"addr": 2147974128,
+"size": 4,
+"file": "npc",
+"sec": ".data",
+"how": [
+[
+"us+delta(main)",
+"D_80077C0C"
+],
+[
+"us+delta(main)",
+"D_80077C10"
+]
+]
+},
+"D_80077C14": {
+"addr": 2147974132,
+"size": 2,
+"file": "npc",
+"sec": ".data",
+"how": [
+[
+"us+delta(main)",
+"D_80077C0C"
+],
+[
+"us+delta(main)",
+"D_80077C10"
+]
+]
+},
+"D_80077C16": {
+"addr": 2147974134,
+"size": 2,
+"file": "npc",
+"sec": ".data",
+"how": [
+[
+"us+delta(main)",
+"D_80077C0C"
+],
+[
+"us+delta(main)",
+"D_80077C10"
+]
+]
+},
+"D_80077C18": {
+"addr": 2147974136,
+"size": 4,
+"file": "npc",
+"sec": ".data",
+"how": [
+[
+"us+delta(main)",
+"D_80077C0C"
+],
+[
+"us+delta(main)",
+"D_80077C10"
+]
+]
+},
+"D_80077C1C": {
+"addr": 2147974140,
+"size": 2,
+"file": "npc",
+"sec": ".data",
+"how": [
+[
+"us+delta(main)",
+"D_80077C0C"
+],
+[
+"us+delta(main)",
+"D_80077C10"
+]
+]
+},
+"D_80077C1E": {
+"addr": 2147974142,
+"size": 2,
+"file": "npc",
+"sec": ".data",
+"how": [
+[
+"us+delta(main)",
+"D_80077C0C"
+],
+[
+"us+delta(main)",
+"D_80077C10"
+]
+]
+},
+"D_80077C20": {
+"addr": 2147974144,
+"size": 4,
+"file": "npc",
+"sec": ".data",
+"how": [
+[
+"us+delta(main)",
+"D_80077C0C"
+],
+[
+"us+delta(main)",
+"D_80077C10"
+]
+]
+},
+"D_80077C24": {
+"addr": 2147974148,
+"size": 4,
+"file": "npc",
+"sec": ".data",
+"how": [
+[
+"us+delta(main)",
+"D_80077C0C"
+],
+[
+"us+delta(main)",
+"D_80077C10"
+]
+]
+},
+"D_80077C28": {
+"addr": 2147974152,
+"size": 2,
+"file": "npc",
+"sec": ".data",
+"how": [
+[
+"us+delta(main)",
+"D_80077C0C"
+],
+[
+"us+delta(main)",
+"D_80077C10"
+]
+]
+},
+"D_80077C2A": {
+"addr": 2147974154,
+"size": 2,
+"file": "npc",
+"sec": ".data",
+"how": [
+[
+"us+delta(main)",
+"D_80077C0C"
+],
+[
+"us+delta(main)",
+"D_80077C10"
+]
+]
+},
+"D_80077C2C": {
+"addr": 2147974156,
+"size": 4,
+"file": "npc",
+"sec": ".data",
+"how": [
+[
+"us+delta(main)",
+"D_80077C0C"
+],
+[
+"us+delta(main)",
+"D_80077C10"
+]
+]
+},
+"D_80077C30": {
+"addr": 2147974160,
+"size": 2,
+"file": "npc",
+"sec": ".data",
+"how": [
+[
+"us+delta(main)",
+"D_80077C0C"
+],
+[
+"us+delta(main)",
+"D_80077C10"
+]
+]
+},
+"D_80077C32": {
+"addr": 2147974162,
+"size": 2,
+"file": "npc",
+"sec": ".data",
+"how": [
+[
+"us+delta(main)",
+"D_80077C0C"
+],
+[
+"us+delta(main)",
+"D_80077C10"
+]
+]
+},
+"D_80077C34": {
+"addr": 2147974164,
+"size": 4,
+"file": "npc",
+"sec": ".data",
+"how": [
+[
+"us+delta(main)",
+"D_80077C0C"
+],
+[
+"us+delta(main)",
+"D_80077C10"
+]
+]
+},
+"D_80077C38": {
+"addr": 2147974168,
+"size": 2,
+"file": "npc",
+"sec": ".data",
+"how": [
+[
+"us+delta(main)",
+"D_80077C0C"
+],
+[
+"us+delta(main)",
+"D_80077C10"
+]
+]
+},
+"D_80077C3A": {
+"addr": 2147974170,
+"size": 2,
+"file": "npc",
+"sec": ".data",
+"how": [
+[
+"us+delta(main)",
+"D_80077C0C"
+],
+[
+"us+delta(main)",
+"D_80077C10"
+]
+]
+},
+"gPlayerStatusPtr": {
+"addr": 2148498624,
+"size": 4,
+"file": "npc_collision",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gPlayerStatusPtr"
+]
+]
+},
+"PartnerCommand.0": {
+"addr": 2148585200,
+"size": 4,
+"file": "world/partners",
+"sec": ".bss",
+"how": [
+[
+"us+delta(engine1 bss)",
+"D_8010CFBC"
+],
+[
+"us+delta(engine1 bss)",
+"D_8010CFC4"
+]
+]
+},
+"PartnerCommandState": {
+"addr": 2148585204,
+"size": 4,
+"file": "world/partners",
+"sec": ".bss",
+"how": [
+[
+"us+delta(engine1 bss)",
+"D_8010CFBC"
+],
+[
+"us+delta(engine1 bss)",
+"D_8010CFC4"
+]
+]
+},
+"gPlayerMoveHistory": {
+"addr": 2148585208,
+"size": 640,
+"file": "world/partners",
+"sec": ".bss",
+"how": [
+[
+"us+delta(engine1 bss)",
+"D_8010CFBC"
+],
+[
+"us+delta(engine1 bss)",
+"D_8010CFC4"
+]
+]
+},
+"gPlayerMoveHistoryIndex": {
+"addr": 2148585848,
+"size": 4,
+"file": "world/partners",
+"sec": ".bss",
+"how": [
+[
+"us+delta(engine1 bss)",
+"D_8010CFBC"
+],
+[
+"us+delta(engine1 bss)",
+"D_8010CFC4"
+]
+]
+},
+"D_8010CFBC": {
+"addr": 2148585852,
+"size": 4,
+"file": "world/partners",
+"sec": ".bss",
+"how": [
+[
+"us+delta(engine1 bss)",
+"D_8010CFBC"
+],
+[
+"us+delta(engine1 bss)",
+"D_8010CFC4"
+]
+]
+},
+"wPartnerTetherDistance": {
+"addr": 2148585856,
+"size": 4,
+"file": "world/partners",
+"sec": ".bss",
+"how": [
+[
+"us+delta(engine1 bss)",
+"D_8010CFBC"
+],
+[
+"us+delta(engine1 bss)",
+"D_8010CFC4"
+]
+]
+},
+"D_8010CFC4": {
+"addr": 2148585860,
+"size": 4,
+"file": "world/partners",
+"sec": ".bss",
+"how": [
+[
+"us+delta(engine1 bss)",
+"D_8010CFBC"
+],
+[
+"us+delta(engine1 bss)",
+"D_8010CFC4"
+]
+]
+},
+"wPartnerFollowState": {
+"addr": 2148585864,
+"size": 2,
+"file": "world/partners",
+"sec": ".bss",
+"how": [
+[
+"us+delta(engine1 bss)",
+"D_8010CFBC"
+],
+[
+"us+delta(engine1 bss)",
+"D_8010CFC4"
+]
+]
+},
+"D_8010CFCA": {
+"addr": 2148585866,
+"size": 2,
+"file": "world/partners",
+"sec": ".bss",
+"how": [
+[
+"us+delta(engine1 bss)",
+"D_8010CFBC"
+],
+[
+"us+delta(engine1 bss)",
+"D_8010CFC4"
+]
+]
+},
+"D_8010CFCC": {
+"addr": 2148585868,
+"size": 2,
+"file": "world/partners",
+"sec": ".bss",
+"how": [
+[
+"us+delta(engine1 bss)",
+"D_8010CFBC"
+],
+[
+"us+delta(engine1 bss)",
+"D_8010CFC4"
+]
+]
+},
+"D_8010CFCE": {
+"addr": 2148585870,
+"size": 2,
+"file": "world/partners",
+"sec": ".bss",
+"how": [
+[
+"us+delta(engine1 bss)",
+"D_8010CFBC"
+],
+[
+"us+delta(engine1 bss)",
+"D_8010CFC4"
+]
+]
+},
+"wPartnerNpcIndex": {
+"addr": 2148585872,
+"size": 4,
+"file": "world/partners",
+"sec": ".bss",
+"how": [
+[
+"us+delta(engine1 bss)",
+"D_8010CFBC"
+],
+[
+"us+delta(engine1 bss)",
+"D_8010CFC4"
+]
+]
+},
+"wPartnerCurrentScript": {
+"addr": 2148585876,
+"size": 4,
+"file": "world/partners",
+"sec": ".bss",
+"how": [
+[
+"us+delta(engine1 bss)",
+"D_8010CFBC"
+],
+[
+"us+delta(engine1 bss)",
+"D_8010CFC4"
+]
+]
+},
+"wCurrentPartnerId": {
+"addr": 2148585880,
+"size": 4,
+"file": "world/partners",
+"sec": ".bss",
+"how": [
+[
+"us+delta(engine1 bss)",
+"D_8010CFBC"
+],
+[
+"us+delta(engine1 bss)",
+"D_8010CFC4"
+]
+]
+},
+"wPartnerCurrentScriptID": {
+"addr": 2148585884,
+"size": 4,
+"file": "world/partners",
+"sec": ".bss",
+"how": [
+[
+"us+delta(engine1 bss)",
+"D_8010CFBC"
+],
+[
+"us+delta(engine1 bss)",
+"D_8010CFC4"
+]
+]
+},
+"D_8010CFE0": {
+"addr": 2148585888,
+"size": 4,
+"file": "world/partners",
+"sec": ".bss",
+"how": [
+[
+"us+delta(engine1 bss)",
+"D_8010CFBC"
+],
+[
+"us+delta(engine1 bss)",
+"D_8010CFC4"
+]
+]
+},
+"NextPartnerID": {
+"addr": 2148585892,
+"size": 4,
+"file": "world/partners",
+"sec": ".bss",
+"how": [
+[
+"us+delta(engine1 bss)",
+"D_8010CFBC"
+],
+[
+"us+delta(engine1 bss)",
+"D_8010CFC4"
+]
+]
+},
+"NextPartnerCommand": {
+"addr": 2148585896,
+"size": 4,
+"file": "world/partners",
+"sec": ".bss",
+"how": [
+[
+"us+delta(engine1 bss)",
+"D_8010CFBC"
+],
+[
+"us+delta(engine1 bss)",
+"D_8010CFC4"
+]
+]
+},
+"wPartner": {
+"addr": 2148585900,
+"size": 4,
+"file": "world/partners",
+"sec": ".bss",
+"how": [
+[
+"us+delta(engine1 bss)",
+"D_8010CFBC"
+],
+[
+"us+delta(engine1 bss)",
+"D_8010CFC4"
+]
+]
+},
+"wPartnerHudScripts": {
+"addr": 2148499600,
+"size": 64,
+"file": "world/partners",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gPartnerAnimations"
+],
+[
+"pattern",
+"StatusBarSPIncrementOffsets"
+]
+]
+},
+"wDisabledPartnerHudScripts": {
+"addr": 2148499664,
+"size": 64,
+"file": "world/partners",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gPartnerAnimations"
+],
+[
+"pattern",
+"StatusBarSPIncrementOffsets"
+]
+]
+},
+"DigitHudScripts": {
+"addr": 2148499728,
+"size": 40,
+"file": "world/partners",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gPartnerAnimations"
+],
+[
+"pattern",
+"StatusBarSPIncrementOffsets"
+]
+]
+},
+"TimesHudScript": {
+"addr": 2148499768,
+"size": 4,
+"file": "world/partners",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gPartnerAnimations"
+],
+[
+"pattern",
+"StatusBarSPIncrementOffsets"
+]
+]
+},
+"SlashHudScript": {
+"addr": 2148499772,
+"size": 4,
+"file": "world/partners",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gPartnerAnimations"
+],
+[
+"pattern",
+"StatusBarSPIncrementOffsets"
+]
+]
+},
+"SPIncrementHudScripts": {
+"addr": 2148499776,
+"size": 28,
+"file": "world/partners",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gPartnerAnimations"
+],
+[
+"pattern",
+"StatusBarSPIncrementOffsets"
+]
+]
+},
+"SPStarHudScripts": {
+"addr": 2148499804,
+"size": 28,
+"file": "world/partners",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gPartnerAnimations"
+],
+[
+"pattern",
+"StatusBarSPIncrementOffsets"
+]
+]
+},
+"StatusBarSPIncrementOffsets": {
+"addr": 2148499832,
+"size": 40,
+"file": "world/partners",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gPartnerAnimations"
+],
+[
+"pattern",
+"StatusBarSPIncrementOffsets"
+]
+]
+},
+"UseItemDmaArgs": {
+"addr": 2148499872,
+"size": 16,
+"file": "world/partners",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gPartnerAnimations"
+],
+[
+"pattern",
+"StatusBarSPIncrementOffsets"
+]
+]
+},
+"D_800F8020": {
+"addr": 2148499888,
+"size": 4,
+"file": "world/partners",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gPartnerAnimations"
+],
+[
+"pattern",
+"StatusBarSPIncrementOffsets"
+]
+]
+},
+"wPartnerMoveGoalX": {
+"addr": 2148499892,
+"size": 4,
+"file": "world/partners",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gPartnerAnimations"
+],
+[
+"pattern",
+"StatusBarSPIncrementOffsets"
+]
+]
+},
+"wPartnerMoveGoalZ": {
+"addr": 2148499896,
+"size": 4,
+"file": "world/partners",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gPartnerAnimations"
+],
+[
+"pattern",
+"StatusBarSPIncrementOffsets"
+]
+]
+},
+"wPartnerMoveTime": {
+"addr": 2148499900,
+"size": 4,
+"file": "world/partners",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gPartnerAnimations"
+],
+[
+"pattern",
+"StatusBarSPIncrementOffsets"
+]
+]
+},
+"wPartnerMoveSpeed": {
+"addr": 2148499904,
+"size": 4,
+"file": "world/partners",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gPartnerAnimations"
+],
+[
+"pattern",
+"StatusBarSPIncrementOffsets"
+]
+]
+},
+"D_800F8034": {
+"addr": 2148499908,
+"size": 4,
+"file": "world/partners",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gPartnerAnimations"
+],
+[
+"pattern",
+"StatusBarSPIncrementOffsets"
+]
+]
+},
+"D_800F8038": {
+"addr": 2148499912,
+"size": 2,
+"file": "world/partners",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gPartnerAnimations"
+],
+[
+"pattern",
+"StatusBarSPIncrementOffsets"
+]
+]
+},
+"D_800F803A": {
+"addr": 2148499914,
+"size": 2,
+"file": "world/partners",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gPartnerAnimations"
+],
+[
+"pattern",
+"StatusBarSPIncrementOffsets"
+]
+]
+},
+"wPartners": {
+"addr": 2148499916,
+"size": 768,
+"file": "world/partners",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gPartnerAnimations"
+],
+[
+"pattern",
+"StatusBarSPIncrementOffsets"
+]
+]
+},
+"wSavedPartnerPosX": {
+"addr": 2148500684,
+"size": 4,
+"file": "world/partners",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gPartnerAnimations"
+],
+[
+"pattern",
+"StatusBarSPIncrementOffsets"
+]
+]
+},
+"wSavedPartnerPosY": {
+"addr": 2148500688,
+"size": 4,
+"file": "world/partners",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gPartnerAnimations"
+],
+[
+"pattern",
+"StatusBarSPIncrementOffsets"
+]
+]
+},
+"wSavedPartnerPosZ": {
+"addr": 2148500692,
+"size": 4,
+"file": "world/partners",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gPartnerAnimations"
+],
+[
+"pattern",
+"StatusBarSPIncrementOffsets"
+]
+]
+},
+"gPartnerAnimations": {
+"addr": 2148500696,
+"size": 432,
+"file": "world/partners",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gPartnerAnimations"
+],
+[
+"pattern",
+"StatusBarSPIncrementOffsets"
+]
+]
+},
+"D_800F84F8": {
+"addr": 2148501128,
+"size": 4,
+"file": "world/partners",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gPartnerAnimations"
+],
+[
+"pattern",
+"StatusBarSPIncrementOffsets"
+]
+]
+},
+"heap_nextMallocID": {
+"addr": 2147959376,
+"size": 2,
+"file": "43F0",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gRandSeed"
+],
+[
+"pattern",
+"sCosineTable"
+]
+]
+},
+"sCosineTable": {
+"addr": 2147959380,
+"size": 364,
+"file": "43F0",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gRandSeed"
+],
+[
+"pattern",
+"sCosineTable"
+]
+]
+},
+"sIntegerDigits": {
+"addr": 2147959744,
+"size": 48,
+"file": "43F0",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gRandSeed"
+],
+[
+"pattern",
+"sCosineTable"
+]
+]
+},
+"gRandSeed": {
+"addr": 2147959792,
+"size": 4,
+"file": "43F0",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gRandSeed"
+],
+[
+"pattern",
+"sCosineTable"
+]
+]
+},
+"sAtanFactors": {
+"addr": 2147959796,
+"size": 364,
+"file": "43F0",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gRandSeed"
+],
+[
+"pattern",
+"sCosineTable"
+]
+]
+},
+"D_80074580": {
+"addr": 2147960160,
+"size": 80,
+"file": "43F0",
+"sec": ".data",
+"how": [
+[
+"jpsym",
+"gRandSeed"
+],
+[
+"pattern",
+"sCosineTable"
+]
+]
+},
+"PrevPlayerCamRelativeYaw": {
+"addr": 2148498640,
+"size": 4,
+"file": "world/actions",
+"sec": ".data",
+"how": [
+[
+"pattern",
+"GravityParamsStartJump"
+],
+[
+"pattern",
+"GravityParamsStartFall"
+]
+]
+},
+"D_800F7B44": {
+"addr": 2148498644,
+"size": 4,
+"file": "world/actions",
+"sec": ".data",
+"how": [
+[
+"pattern",
+"GravityParamsStartJump"
+],
+[
+"pattern",
+"GravityParamsStartFall"
+]
+]
+},
+"D_800F7B48": {
+"addr": 2148498648,
+"size": 4,
+"file": "world/actions",
+"sec": ".data",
+"how": [
+[
+"pattern",
+"GravityParamsStartJump"
+],
+[
+"pattern",
+"GravityParamsStartFall"
+]
+]
+},
+"D_800F7B4C": {
+"addr": 2148498652,
+"size": 4,
+"file": "world/actions",
+"sec": ".data",
+"how": [
+[
+"pattern",
+"GravityParamsStartJump"
+],
+[
+"pattern",
+"GravityParamsStartFall"
+]
+]
+},
+"GravityParamsStartJump": {
+"addr": 2148498656,
+"size": 16,
+"file": "world/actions",
+"sec": ".data",
+"how": [
+[
+"pattern",
+"GravityParamsStartJump"
+],
+[
+"pattern",
+"GravityParamsStartFall"
+]
+]
+},
+"GravityParamsStartFall": {
+"addr": 2148498672,
+"size": 16,
+"file": "world/actions",
+"sec": ".data",
+"how": [
+[
+"pattern",
+"GravityParamsStartJump"
+],
+[
+"pattern",
+"GravityParamsStartFall"
+]
+]
+},
+"DefaultWalkSpeed": {
+"addr": 2148498688,
+"size": 4,
+"file": "world/actions",
+"sec": ".data",
+"how": [
+[
+"pattern",
+"GravityParamsStartJump"
+],
+[
+"pattern",
+"GravityParamsStartFall"
+]
+]
+},
+"DefaultMoveSpeed": {
+"addr": 2148498692,
+"size": 4,
+"file": "world/actions",
+"sec": ".data",
+"how": [
+[
+"pattern",
+"GravityParamsStartJump"
+],
+[
+"pattern",
+"GravityParamsStartFall"
+]
+]
+},
+"D_800F7B78": {
+"addr": 2148498696,
+"size": 4,
+"file": "world/actions",
+"sec": ".data",
+"how": [
+[
+"pattern",
+"GravityParamsStartJump"
+],
+[
+"pattern",
+"GravityParamsStartFall"
+]
+]
+},
+"D_800F7B7C": {
+"addr": 2148498700,
+"size": 4,
+"file": "world/actions",
+"sec": ".data",
+"how": [
+[
+"pattern",
+"GravityParamsStartJump"
+],
+[
+"pattern",
+"GravityParamsStartFall"
+]
+]
+},
+"FootstepSoundSelector": {
+"addr": 2148498704,
+"size": 2,
+"file": "world/actions",
+"sec": ".data",
+"how": [
+[
+"pattern",
+"GravityParamsStartJump"
+],
+[
+"pattern",
+"GravityParamsStartFall"
+]
+]
+},
+"D_800F7B84": {
+"addr": 2148498708,
+"size": 12,
+"file": "world/actions",
+"sec": ".data",
+"how": [
+[
+"pattern",
+"GravityParamsStartJump"
+],
+[
+"pattern",
+"GravityParamsStartFall"
+]
+]
+},
+"LastMidairPlayerVelY": {
+"addr": 2148498720,
+"size": 4,
+"file": "world/actions",
+"sec": ".data",
+"how": [
+[
+"pattern",
+"GravityParamsStartJump"
+],
+[
+"pattern",
+"GravityParamsStartFall"
+]
+]
+},
+"ClubbaDisguiseExtraAnims": {
+"addr": 2148498724,
+"size": 40,
+"file": "world/actions",
+"sec": ".data",
+"how": [
+[
+"pattern",
+"GravityParamsStartJump"
+],
+[
+"pattern",
+"GravityParamsStartFall"
+]
+]
+},
+"HammerBroDisguiseExtraAnims": {
+"addr": 2148498764,
+"size": 44,
+"file": "world/actions",
+"sec": ".data",
+"how": [
+[
+"pattern",
+"GravityParamsStartJump"
+],
+[
+"pattern",
+"GravityParamsStartFall"
+]
+]
+},
+"KoopatrolDisguiseExtraAnims": {
+"addr": 2148498808,
+"size": 52,
+"file": "world/actions",
+"sec": ".data",
+"how": [
+[
+"pattern",
+"GravityParamsStartJump"
+],
+[
+"pattern",
+"GravityParamsStartFall"
+]
+]
+},
+"BasicPeachDisguiseAnims": {
+"addr": 2148498860,
+"size": 96,
+"file": "world/actions",
+"sec": ".data",
+"how": [
+[
+"pattern",
+"GravityParamsStartJump"
+],
+[
+"pattern",
+"GravityParamsStartFall"
+]
+]
+},
+"PeachDisguiseExtraAnims": {
+"addr": 2148498956,
+"size": 16,
+"file": "world/actions",
+"sec": ".data",
+"how": [
+[
+"pattern",
+"GravityParamsStartJump"
+],
+[
+"pattern",
+"GravityParamsStartFall"
+]
+]
+},
+"PlayerActionsTable": {
+"addr": 2148498972,
+"size": 624,
+"file": "world/actions",
+"sec": ".data",
+"how": [
+[
+"pattern",
+"GravityParamsStartJump"
+],
+[
+"pattern",
+"GravityParamsStartFall"
+]
+]
+},
+"D_8010CD20": {
+"addr": 2148585184,
+"size": 4,
+"file": "world/actions",
+"sec": ".bss",
+"how": [
+[
+"us+delta(engine1 bss)",
+"D_8010CD20"
+]
+]
+},
+"StickExtremeX": {
+"addr": 2148116096,
+"size": 2,
+"file": "input",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"StickExtremeX"
+],
+[
+"jpsym",
+"StickExtremeY"
+]
+]
+},
+"StickExtremeY": {
+"addr": 2148116098,
+"size": 2,
+"file": "input",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"StickExtremeX"
+],
+[
+"jpsym",
+"StickExtremeY"
+]
+]
+},
+"StickRetriggerStateX": {
+"addr": 2148116100,
+"size": 2,
+"file": "input",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"StickExtremeX"
+],
+[
+"jpsym",
+"StickExtremeY"
+]
+]
+},
+"StickRetriggerStateY": {
+"addr": 2148116102,
+"size": 2,
+"file": "input",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"StickExtremeX"
+],
+[
+"jpsym",
+"StickExtremeY"
+]
+]
+},
+"D_8009A6A8": {
+"addr": 2148116104,
+"size": 4,
+"file": "input",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"StickExtremeX"
+],
+[
+"jpsym",
+"StickExtremeY"
+]
+]
+},
+"PulseStoneNotificationCallback": {
+"addr": 2148584160,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"D_8010C924": {
+"addr": 2148584164,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"D_8010C928": {
+"addr": 2148584168,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"D_8010C92C": {
+"addr": 2148584172,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"wPartnerNpc": {
+"addr": 2148584176,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"TweesterTouchingPlayer": {
+"addr": 2148584180,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"PlayerNormalYaw": {
+"addr": 2148584184,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"ISpyNotificationCallback": {
+"addr": 2148584188,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"TalkNotificationCallback": {
+"addr": 2148584192,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"gSpinHistoryBufferPos": {
+"addr": 2148584196,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"D_8010C948": {
+"addr": 2148584200,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"NpcHitQueryBehindRightY": {
+"addr": 2148584204,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"D_8010C950": {
+"addr": 2148584208,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"TweesterTouchingPartner": {
+"addr": 2148584212,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"InteractNotificationCallback": {
+"addr": 2148584216,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"PrevPlayerDirection": {
+"addr": 2148584220,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"JumpedOnSwitchX": {
+"addr": 2148584224,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"D_8010C964": {
+"addr": 2148584228,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"NpcHitQueryBehindCollider": {
+"addr": 2148584232,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"PeachDisguiseNpcIndex": {
+"addr": 2148584236,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"NpcHitQueryAheadY": {
+"addr": 2148584240,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"NpcHitQueryBehindLeftY": {
+"addr": 2148584244,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"NpcHitQueryColliderID": {
+"addr": 2148584248,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"JumpedOnSwitchZ": {
+"addr": 2148584252,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"PlayerRunStateTime": {
+"addr": 2148584256,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"StepUpLastYaw": {
+"addr": 2148584260,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"D_8010C988": {
+"addr": 2148584264,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"NpcHitQueryAheadCollider": {
+"addr": 2148584268,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"PlayerNormalPitch": {
+"addr": 2148584272,
+"size": 4,
+"file": "bss/engine1_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"wPartnerNpc"
+]
+]
+},
+"gPartnerStatus": {
+"addr": 2148593008,
+"size": 864,
+"file": "bss/engine1_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gPartnerStatus"
+],
+[
+"jpsym",
+"gPlayerStatus"
+]
+]
+},
+"gSpinHistoryPosY": {
+"addr": 2148593872,
+"size": 24,
+"file": "bss/engine1_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gPartnerStatus"
+],
+[
+"jpsym",
+"gPlayerStatus"
+]
+]
+},
+"gSpinHistoryPosX": {
+"addr": 2148593896,
+"size": 24,
+"file": "bss/engine1_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gPartnerStatus"
+],
+[
+"jpsym",
+"gPlayerStatus"
+]
+]
+},
+"gSpinHistoryPosZ": {
+"addr": 2148593920,
+"size": 24,
+"file": "bss/engine1_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gPartnerStatus"
+],
+[
+"jpsym",
+"gPlayerStatus"
+]
+]
+},
+"gStatusBar": {
+"addr": 2148593944,
+"size": 112,
+"file": "bss/engine1_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gPartnerStatus"
+],
+[
+"jpsym",
+"gPlayerStatus"
+]
+]
+},
+"gPlayerStatus": {
+"addr": 2148594056,
+"size": 648,
+"file": "bss/engine1_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gPartnerStatus"
+],
+[
+"jpsym",
+"gPlayerStatus"
+]
+]
+},
+"gPlayerSpinState": {
+"addr": 2148594704,
+"size": 52,
+"file": "bss/engine1_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gPartnerStatus"
+],
+[
+"jpsym",
+"gPlayerStatus"
+]
+]
+},
+"D_8010F284": {
+"addr": 2148594756,
+"size": 12,
+"file": "bss/engine1_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gPartnerStatus"
+],
+[
+"jpsym",
+"gPlayerStatus"
+]
+]
+},
+"gPlayerData": {
+"addr": 2148594768,
+"size": 1064,
+"file": "bss/engine1_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gPartnerStatus"
+],
+[
+"jpsym",
+"gPlayerStatus"
+]
+]
+},
+"gSpinHistoryPosAngle": {
+"addr": 2148595832,
+"size": 10,
+"file": "bss/engine1_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gPartnerStatus"
+],
+[
+"jpsym",
+"gPlayerStatus"
+]
+]
+},
+"nuScPreNMIFlag": {
+"addr": 2148115856,
+"size": 1,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"D_8009A5B4": {
+"addr": 2148115860,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"ContPadData": {
+"addr": 2148115864,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"D_8009A5BC": {
+"addr": 2148115868,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"gSoundGlobals": {
+"addr": 2148115872,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"D_8009A5C4": {
+"addr": 2148115876,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"__osBaseCounter": {
+"addr": 2148115880,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"gBGMPlayerC": {
+"addr": 2148115884,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"gEncounterSubState": {
+"addr": 2148115888,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"CurrentSefCmdHandler": {
+"addr": 2148115892,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"gTimeFreezeMode": {
+"addr": 2148115896,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"nuGfxZBuffer": {
+"addr": 2148115900,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"nuContDataLockKey": {
+"addr": 2148115904,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"__osViIntrCount": {
+"addr": 2148115908,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"BeginSoundUpdateCallback": {
+"addr": 2148115912,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"CamLengthScale": {
+"addr": 2148115916,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"nuGfxCfbCounter": {
+"addr": 2148115920,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"gCurrentModelTreeNodeInfo": {
+"addr": 2148115924,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"nuGfxDisplay": {
+"addr": 2148115928,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"gBGMPlayerB": {
+"addr": 2148115932,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"gEncounterState": {
+"addr": 2148115936,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"gNpcCount": {
+"addr": 2148115940,
+"size": 2,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"__osMaxControllers": {
+"addr": 2148115942,
+"size": 1,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"__osCurrentTime": {
+"addr": 2148115944,
+"size": 8,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"nuGfxUcode": {
+"addr": 2148115952,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"nuContNum": {
+"addr": 2148115956,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"nuGfxTaskSpool": {
+"addr": 2148115960,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"__osContLastCmd": {
+"addr": 2148115964,
+"size": 1,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"__osEepromTimerMsg": {
+"addr": 2148115968,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"D_8009A624": {
+"addr": 2148115972,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"gAuAmbienceManager": {
+"addr": 2148115976,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"__osTimerCounter": {
+"addr": 2148115980,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"nuIdleFunc": {
+"addr": 2148115984,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"gCurrentCamID": {
+"addr": 2148115988,
+"size": 2,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"nuPiCartHandle": {
+"addr": 2148115992,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"PendingPartnerAbilityResume": {
+"addr": 2148115996,
+"size": 1,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"gSoundManager": {
+"addr": 2148116000,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"D_8009A644": {
+"addr": 2148116004,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"D_8009A648": {
+"addr": 2148116008,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"nuGfxCfb_ptr": {
+"addr": 2148116012,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"gOverrideFlags": {
+"addr": 2148116016,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"HasPreBattleSongPushed": {
+"addr": 2148116020,
+"size": 1,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"nuGfxCfb": {
+"addr": 2148116024,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"D_8009A65C": {
+"addr": 2148116028,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"__osFinalrom": {
+"addr": 2148116032,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"gBGMPlayerA": {
+"addr": 2148116036,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"gFirstStrikeMessagePos": {
+"addr": 2148116040,
+"size": 2,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"gMainGfxPos": {
+"addr": 2148116044,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"LastBattleStartedBySpin": {
+"addr": 2148116048,
+"size": 1,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"gDisplayContext": {
+"addr": 2148116052,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"EncounterStateChanged": {
+"addr": 2148116056,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"D_8009A67C": {
+"addr": 2148116060,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"ResetFrameBufferArray": {
+"addr": 2148116064,
+"size": 4,
+"file": "bss/main_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"ContPadData"
+],
+[
+"jpsym",
+"gTimeFreezeMode"
+]
+]
+},
+"wMapTexName": {
+"addr": 2148207824,
+"size": 24,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"__osThreadSave": {
+"addr": 2148207848,
+"size": 432,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"nuContWaitMesgQ": {
+"addr": 2148208280,
+"size": 24,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"__osContPifRam": {
+"addr": 2148208304,
+"size": 64,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"gCurrentEncounter": {
+"addr": 2148208368,
+"size": 3060,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"__Dom2SpeedParam": {
+"addr": 2148211432,
+"size": 116,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"nuContStatus": {
+"addr": 2148211548,
+"size": 16,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"D_800B1B90": {
+"addr": 2148211568,
+"size": 432,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"nuContRmbCtl": {
+"addr": 2148212000,
+"size": 40,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"nuContData": {
+"addr": 2148212040,
+"size": 24,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"gCameras": {
+"addr": 2148212064,
+"size": 5472,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"D_800B32E0": {
+"addr": 2148217536,
+"size": 2048,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"D_800B3AE0": {
+"addr": 2148219584,
+"size": 2048,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"gCollisionData": {
+"addr": 2148221632,
+"size": 16,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"nuGfxMesgQ": {
+"addr": 2148221648,
+"size": 24,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"__CartRomHandle": {
+"addr": 2148221672,
+"size": 116,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"__osPiAccessQueue": {
+"addr": 2148221792,
+"size": 24,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"gEffectInstances": {
+"addr": 2148221816,
+"size": 384,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"__Dom1SpeedParam": {
+"addr": 2148222200,
+"size": 116,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"nuBootStack": {
+"addr": 2148222320,
+"size": 8192,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"nuMainStack": {
+"addr": 2148230512,
+"size": 8192,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"nuYieldBuf": {
+"addr": 2148238704,
+"size": 3088,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"auSynDriver": {
+"addr": 2148241792,
+"size": 44,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"D_800B91D0": {
+"addr": 2148241840,
+"size": 131072,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"gZoneCollisionData": {
+"addr": 2148372912,
+"size": 16,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"wMapHitName": {
+"addr": 2148372928,
+"size": 20,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"nuSiMgrMesgQ": {
+"addr": 2148372948,
+"size": 24,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"__osBaseTimer": {
+"addr": 2148372976,
+"size": 32,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"wMapShapeName": {
+"addr": 2148373008,
+"size": 24,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"nuAuHeap": {
+"addr": 2148373032,
+"size": 16,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"__osEepromTimer": {
+"addr": 2148373048,
+"size": 32,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"nuGfxTask": {
+"addr": 2148373080,
+"size": 880,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"gSaveGlobals": {
+"addr": 2148373960,
+"size": 128,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"wMapBgName": {
+"addr": 2148374088,
+"size": 20,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"__osPfsInodeCache": {
+"addr": 2148374112,
+"size": 256,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"rspbootUcodeBuffer": {
+"addr": 2148374368,
+"size": 256,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"D_800D9880": {
+"addr": 2148374624,
+"size": 1792,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"__osEventStateTab": {
+"addr": 2148376416,
+"size": 120,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"__osPfsPifRam": {
+"addr": 2148376544,
+"size": 64,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"D_800DA040": {
+"addr": 2148376608,
+"size": 1024,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"nusched": {
+"addr": 2148377632,
+"size": 1664,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"__osEepromTimerQ": {
+"addr": 2148379296,
+"size": 24,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"nuContPfs": {
+"addr": 2148379320,
+"size": 416,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"nuSiMesgQ": {
+"addr": 2148379736,
+"size": 24,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"D_800DAC90": {
+"addr": 2148379760,
+"size": 24,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"__osSiAccessQueue": {
+"addr": 2148379784,
+"size": 24,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"gCurrentSaveFile": {
+"addr": 2148379808,
+"size": 4992,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"nuContDataMutexQ": {
+"addr": 2148384800,
+"size": 24,
+"file": "bss/main_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"__osThreadSave"
+],
+[
+"jpsym",
+"gCurrentEncounter"
+]
+]
+},
+"gAuxSpriteShadingProfile": {
+"addr": 2148885264,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"HudElemCount": {
+"addr": 2148885268,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"gCurrentCustomModelGfxBuildersPtr": {
+"addr": 2148885272,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"D_801512BC": {
+"addr": 2148885276,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"entity_numEntities": {
+"addr": 2148885280,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"gEntityHeapBase": {
+"addr": 2148885284,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"gHudElementCacheTableRaster": {
+"addr": 2148885288,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"gCurrentModels": {
+"addr": 2148885292,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"gHudElementCacheTablePalette": {
+"addr": 2148885296,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"gAnimCount": {
+"addr": 2148885300,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"gMsgBGScrollAmtX": {
+"addr": 2148885304,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"D_801512DC": {
+"addr": 2148885308,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"gCurrentTransformGroups": {
+"addr": 2148885312,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"gMsgGlobalWaveCounter": {
+"addr": 2148885316,
+"size": 2,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"gCurrentCustomModelGfxPtr": {
+"addr": 2148885320,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"gLastCreatedEntityIndex": {
+"addr": 2148885324,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"gBackgroundTintModePtr": {
+"addr": 2148885328,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"gMsgVarImages": {
+"addr": 2148885332,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"ItemEntitiesCreated": {
+"addr": 2148885336,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"gCurrentModelTreeRoot": {
+"addr": 2148885340,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"gEntityHeapBottom": {
+"addr": 2148885344,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"D_80151304": {
+"addr": 2148885348,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"gCurrentRoomDoorSounds": {
+"addr": 2148885352,
+"size": 2,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"gMsgBGScrollAmtY": {
+"addr": 2148885356,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"gEntityHideMode": {
+"addr": 2148885360,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"gHudElementCacheBuffer": {
+"addr": 2148885364,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"gEntityModelCount": {
+"addr": 2148885368,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"D_8015131C": {
+"addr": 2148885372,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"D_80151320": {
+"addr": 2148885376,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"entity_numShadows": {
+"addr": 2148885380,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"gSpriteShadingProfile": {
+"addr": 2148885384,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"isAreaSpecificEntityDataLoaded": {
+"addr": 2148885388,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"entity_updateCounter": {
+"addr": 2148885392,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"gTriggerCount": {
+"addr": 2148885396,
+"size": 2,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"D_80151338": {
+"addr": 2148885400,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"gHudElementCacheSize": {
+"addr": 2148885404,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"gCurrentDoorSounds": {
+"addr": 2148885408,
+"size": 2,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"D_80151344": {
+"addr": 2148885412,
+"size": 4,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"D_80151348": {
+"addr": 2148885416,
+"size": 16,
+"file": "bss/engine2_pre_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gAuxSpriteShadingProfile"
+],
+[
+"jpsym",
+"HudElemCount"
+]
+]
+},
+"gMusicControlData": {
+"addr": 2148919920,
+"size": 96,
+"file": "bss/engine2_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gMusicControlData"
+],
+[
+"jpsym",
+"D_80159B50"
+]
+]
+},
+"D_80159B50": {
+"addr": 2148920016,
+"size": 512,
+"file": "bss/engine2_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gMusicControlData"
+],
+[
+"jpsym",
+"D_80159B50"
+]
+]
+},
+"gWindows": {
+"addr": 2148920528,
+"size": 2048,
+"file": "bss/engine2_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gMusicControlData"
+],
+[
+"jpsym",
+"D_80159B50"
+]
+]
+},
+"gCollisionStatus": {
+"addr": 2148922576,
+"size": 40,
+"file": "bss/engine2_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gMusicControlData"
+],
+[
+"jpsym",
+"D_80159B50"
+]
+]
+},
+"gCurrentHiddenPanels": {
+"addr": 2148922616,
+"size": 16,
+"file": "bss/engine2_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gMusicControlData"
+],
+[
+"jpsym",
+"D_80159B50"
+]
+]
+},
+"_PLS_NAME_ME": {
+"addr": 2148922632,
+"size": 8,
+"file": "bss/engine2_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gMusicControlData"
+],
+[
+"jpsym",
+"D_80159B50"
+]
+]
+},
+"TextureHandles": {
+"addr": 2148922640,
+"size": 8704,
+"file": "bss/engine2_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gMusicControlData"
+],
+[
+"jpsym",
+"D_80159B50"
+]
+]
+},
+"ScreenOverlays": {
+"addr": 2148931344,
+"size": 48,
+"file": "bss/engine2_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gMusicControlData"
+],
+[
+"jpsym",
+"D_80159B50"
+]
+]
+},
+"AmbientSoundData": {
+"addr": 2148931392,
+"size": 16,
+"file": "bss/engine2_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gMusicControlData"
+],
+[
+"jpsym",
+"D_80159B50"
+]
+]
+},
+"CreateEntityVarArgBuffer": {
+"addr": 2148931408,
+"size": 16,
+"file": "bss/engine2_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gMusicControlData"
+],
+[
+"jpsym",
+"D_80159B50"
+]
+]
+},
+"D_8015C7E0": {
+"addr": 2148931424,
+"size": 32,
+"file": "bss/engine2_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gMusicControlData"
+],
+[
+"jpsym",
+"D_80159B50"
+]
+]
+},
+"D_8015C800": {
+"addr": 2148931456,
+"size": 10368,
+"file": "bss/engine2_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gMusicControlData"
+],
+[
+"jpsym",
+"D_80159B50"
+]
+]
+},
+"D_80164000": {
+"addr": 2148941824,
+"size": 205920,
+"file": "bss/engine2_post_bss",
+"sec": ".bss",
+"how": [
+[
+"jpsym",
+"gMusicControlData"
+],
+[
+"jpsym",
+"D_80159B50"
+]
+]
+}
+}

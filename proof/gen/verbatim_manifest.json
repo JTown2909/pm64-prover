@@ -1,0 +1,182 @@
+[
+ {
+  "file": "collision.c",
+  "line": 490,
+  "name": "test_ray_triangle_general",
+  "sha256_emitted": "f8415f4f91d9d4ad5c696a93ebac5555c0b437ef2ca2035f64d5ebe6a182acb4",
+  "summarized": false,
+  "cut": false,
+  "hook": false
+ },
+ {
+  "file": "collision.c",
+  "line": 587,
+  "name": "test_ray_triangle_down",
+  "sha256_emitted": "75461995910c845e4208fc965203ffbb4d81de929983761f61660736e6a9f6b0",
+  "summarized": false,
+  "cut": false,
+  "hook": false
+ },
+ {
+  "file": "collision.c",
+  "line": 660,
+  "name": "test_ray_triangle_horizontal",
+  "sha256_emitted": "2c9c0f20475c682d2bb4a8384533aabb38310a76032dd0de9a03eaa55b479865",
+  "summarized": false,
+  "cut": false,
+  "hook": false
+ },
+ {
+  "file": "collision.c",
+  "line": 753,
+  "name": "test_ray_colliders",
+  "sha256_emitted": "abfdb4451949d53bfb9d9e3e15c21d023f1a4df4a47adc23172651baf49e042e",
+  "summarized": true,
+  "cut": false,
+  "hook": false
+ },
+ {
+  "file": "77480.c",
+  "line": 423,
+  "name": "player_raycast_general",
+  "sha256_emitted": "2132ce9a3811840af3a2077962d7f54748cf76ddcccd384b5b32a15c5841a1f6",
+  "summarized": false,
+  "cut": false,
+  "hook": false
+ },
+ {
+  "file": "77480.c",
+  "line": 359,
+  "name": "player_test_lateral_overlap",
+  "sha256_emitted": "c83804f27309859b90d786b4efd70f78f5a5488d6c7f9d2b0c1cb7d320673431",
+  "summarized": true,
+  "cut": false,
+  "hook": false
+ },
+ {
+  "file": "77480.c",
+  "line": 538,
+  "name": "player_get_slip_vector",
+  "sha256_emitted": "db7451954082e2431fd1176346a9a59439cdb31f8f7cc705fe74dd0a0d93e03e",
+  "summarized": false,
+  "cut": false,
+  "hook": false
+ },
+ {
+  "file": "77480.c",
+  "line": 545,
+  "name": "player_test_move_with_slipping",
+  "sha256_emitted": "4aa350d4ace884e1cc18dbc26d3e0a505a2ef8c17380ccbc8676b68f0b44c7e7",
+  "summarized": true,
+  "cut": false,
+  "hook": false
+ },
+ {
+  "file": "7BB60.c",
+  "line": 759,
+  "name": "collision_check_player_intersecting_world",
+  "sha256_emitted": "aa93c7717639ce9980743231403e7ccb99e50c56347bf2aef8bd35c7d5fff7f7",
+  "summarized": false,
+  "cut": false,
+  "hook": false
+ },
+ {
+  "file": "7BB60.c",
+  "line": 496,
+  "name": "collision_main_lateral",
+  "sha256_emitted": "a2af55bcff300b73f070df5821e369c731c8c842ea88b01e9bb10e7a8840363b",
+  "summarized": false,
+  "cut": false,
+  "hook": true
+ },
+ {
+  "file": "7BB60.c",
+  "line": 991,
+  "name": "func_800E4AD8",
+  "sha256_emitted": "5283b1a0994ca6af1d43502dff1885bdd188f4e8eb1bcb60b2642f535b0be27d",
+  "summarized": false,
+  "cut": false,
+  "hook": false
+ },
+ {
+  "file": "npc_collision.c",
+  "line": 447,
+  "name": "npc_raycast_general",
+  "sha256_emitted": "fbc61f6cee6306e0bc42e769fa19828bdbbc820e7520c1ae33482545cae5d5bd",
+  "summarized": false,
+  "cut": false,
+  "hook": false
+ },
+ {
+  "file": "npc_collision.c",
+  "line": 478,
+  "name": "npc_get_slip_vector",
+  "sha256_emitted": "d89e6154e39b1b7eecc7569316cc2c9faace0e7c69e0269bfceaf7fae72ffefa",
+  "summarized": false,
+  "cut": false,
+  "hook": false
+ },
+ {
+  "file": "npc_collision.c",
+  "line": 485,
+  "name": "npc_test_move_with_slipping",
+  "sha256_emitted": "bc918817e3dad3c80e61feb7cfd092362541c8646a01d2d2eaed991cfd9520dd",
+  "summarized": true,
+  "cut": false,
+  "hook": false
+ },
+ {
+  "file": "npc_collision.c",
+  "line": 573,
+  "name": "npc_test_move_taller_with_slipping",
+  "sha256_emitted": "c4d85e57560d7684ed9571552d4e9d197187059626cb44553f4987df88c7af65",
+  "summarized": false,
+  "cut": false,
+  "hook": false
+ },
+ {
+  "file": "npc_collision.c",
+  "line": 596,
+  "name": "npc_test_move_simple_with_slipping",
+  "sha256_emitted": "1dac1417cc5ceff29c305b66c6786737a449881bfc29bd10f343e725ba14aced",
+  "summarized": false,
+  "cut": false,
+  "hook": false
+ },
+ {
+  "file": "npc_collision.c",
+  "line": 625,
+  "name": "npc_test_move_complex_with_slipping",
+  "sha256_emitted": "5bcf9e0e580097234ca859c1ade0d4510d3955967b9bb04de6570877a60c10fa",
+  "summarized": false,
+  "cut": false,
+  "hook": false
+ },
+ {
+  "file": "npc.c",
+  "line": 1014,
+  "name": "npc_move_heading",
+  "sha256_emitted": "98f9e5fd84d24166c1e01379f61ed307aac81f355a3ac9142f71456456f3ca9e",
+  "summarized": false,
+  "cut": false,
+  "hook": false
+ },
+ {
+  "file": "world/partner/lakilester.c",
+  "line": 312,
+  "name": "N(apply_riding_static_collisions)",
+  "sha256_emitted": "62c2fac7fd83594d55c10c055a406e4b32bf0a1488803371eb87076f707ac843",
+  "summarized": false,
+  "cut": false,
+  "hook": false
+ },
+ {
+  "file": "world/partner/lakilester.c",
+  "line": 368,
+  "name": "N(update_riding_physics)",
+  "sha256_emitted": "9f0bfa005933c1f3712f8c024093de61be08a9e7f49b054ebdd6918f031d0bd6",
+  "summarized": false,
+  "cut": true,
+  "hook": false
+ }
+]

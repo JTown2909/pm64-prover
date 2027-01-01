@@ -1,0 +1,4 @@
+mount_v24_x0 L=93199 E=12211 F=0 X=5504 FAILlog=0
+mount_v24g_x1 L=96470 E=143287 F=0 X=40 FAILlog=0
+mount_v24g_x2 L=120738 E=179236 F=0 X=8 FAILlog=0
+mount_v24g_x3 L=121578 E=176993 F=0 X=93 FAILlog=0
