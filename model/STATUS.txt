@@ -1,0 +1,9 @@
+push2_a0  {'proved': 22, 'timed out': 2}; leaves 26091 (seam-split 7845)
+    timeout: t01 t51
+move_a0   {'proved': 124, 'timed out': 13, 'aborted (failed leaves)': 1, 'not run': 54}; leaves 237347 (seam-split 0)
+    timeout: t10_p6 t11_p0 t12_p3 t12_p4 t12_p6 t20_p0 t23_p3 t23_p4 t30_p0 t30_p7 t40_p3 t41_p2 t41_p3
+    aborted: move_a0_p0_t41
+push2_a1  {'proved': 23, 'timed out': 1}; leaves 105092 (seam-split 223)
+    timeout: t01
+mvJ_a1    {'proved': 8, 'running': 2, 'not run': 181, 'aborted (failed leaves)': 1}; leaves 0 (seam-split 0)
+    aborted: mvJ_a1_p1_t01

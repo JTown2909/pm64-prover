@@ -127,7 +127,45 @@ What can and cannot be claimed:
   require that every branch a certificate's paths take was exercised by some bit-exact validation route. Otherwise,
   add a route.
 
-## Phase 4: applications
+## Phase 4 (this session): the model and inductive invariants (model/MODEL.md, proof/INVARIANTS.md)
+
+Done:
+- **Model** (model/MODEL.md): the overworld frame as a transition system over pmcore's state; input alphabet (exact
+  stick classes); the one-frame function in JP order with the lateral branch table; the projection onto the
+  invariant's fields and its side conditions (W, G1, Y, V, K, L); binary32 semantics and the soundness chain.
+- **Framework**: invariant = per-mode regions (exact 1/32 grid unions of shrunk o434 polygons) + intervals; step lemmas
+  over every binary32 value; prover4 (untrusted; vertex-first splits, seam-split leaves, exact CANDIDATE output),
+  checker4 (independent re-walk; new leaf token M), glue.py (exact region containments + family coverage),
+  counterexample loop through pmcore.so itself (model/src/cworld.c loads the world file into pmcore's gCollisionData,
+  no recording needed), manifest.py (verbatim re-extraction identical, SHA-256 of the trusted files).
+- **Engine**: optional seam split for axis-aligned horizontal rays (partition of the height at edge-expression sign
+  changes, horizontal cross coordinate enumerated). Default off: Phase 3 certificates re-check unchanged.
+  Differential test against pmcore.so: 20,000 vectors, 40,000 singleton cells bit-exact, 19,995 widened contained,
+  0 unsound.
+- **o434, on foot**: frame split into move + push2; the grounded chain I_pf(2) -> J(3) -> I_pf(2) (results and open
+  tiles: INVARIANTS.md section 7). Two REAL counterexamples found and confirmed in pmcore.so: an airborne push crack at a
+  quad diagonal seam (push2 J -> I_pf(2) false in the air) and an airborne grazing move that loses margin (J(3) -> J(3)
+  false for the move alone, because the yaw +-35 deg overlap tests never push: MODEL §4.2 step 6). So the airborne
+  on-foot invariant is open; the obstacle is exactly the set of float cracks of the push rays.
+- **Init**: the real entry re-created in the emulator (entry1, 151/151 bit-exact); ice_resp re-recorded (406/406).
+- **Laki**: exact follow-speed bound from the state-0 rule (laki_bound.py): 36.325 if Laki and the history stay at
+  margin 9.1, 40.255 at margin 3.0 (the catch-up clip needs 39.05): the history-region hypothesis decides it. Open.
+- **Ice Staircase**: Phase 2 windows restated as exact reachability facts; along the recorded path the stick is read on
+  frames 20-121 and not on 122-125; 43,087 distinct states after frame 120; cost of the different-sticks closure
+  ~1.0e9 core steps. Open items unchanged.
+
+Next (in order of value):
+1. Crack sets: enumerate, per face seam and push direction, the binary32 (cross, height) pairs where both triangle
+   tests fail (a few million concrete evaluations per seam), and state the airborne invariant as "J(3) except on
+   crack points, with a bounded number of consecutive crack frames" -- or find a concrete escape through them.
+2. Finish the open push/move tiles (vertex tips: the interval correlation loss of the pinned z; affine forms would
+   remove it), then the mount for moveSpeed up to the follow bound, ride and dismount with the seam split.
+3. Extract partners.c follow code (partner_flying_follow_player, update_player_tracking, npc_move_heading) into the
+   engine and prove the relational follow invariant "pending target within D of Laki".
+4. Extract the vertical code (phys_update_jump/falling, phys_main_collision_below) to discharge G1 and Y.
+5. Ice: run the 1.0e9-step different-sticks closure; interval invariants for the riding fall (frames 20-119).
+
+## Phase 4 plan (original text)
 
 1. **kzn_18 box escape** (pwclip §7: lava-pit rim o434, 14 two-sided walls, y 25-125). Question: is any escape
    reachable from inside, on foot, by jump, spin, hammer or Laki? Steps:

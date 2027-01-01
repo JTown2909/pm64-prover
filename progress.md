@@ -142,3 +142,41 @@ predictions were replayed in the emulator: same outcome, bit-exact.
 | other exits (core) | corner ejection (within 1.6 of (-385,-30)); low-speed mount clip (margin <= 10.13); none reached |
 | proved | standing frame keeps I_pf(2.0) (grounded + airborne) and I_pf(0.3); low-speed ground mount from I_pf(2.0) keeps Laki >= 9.11 inside, whole box except an east strip of <= 95 sq units |
 | not proved | moving on-foot frame, ride, dismount, airborne / fast mount, partner-follow bound; Ice Staircase questions |
+
+# Phase 4 (model + inductive invariants; model/, proof/inv*.h, proof/prover4.cpp, proof/checker4.cpp)
+- 14:45 started.  Xvfb :290 (own), shm /dev/shm/pmcore4.
+- 14:55 frame split for the on-foot invariant: collision_main_lateral = move (everything but the final pushes:
+  enableCollisionOverlapsCheck = 1 skips exactly those) + push2 (the two verbatim lines).  Point sampling (engine =
+  concrete): candidate margin >= 5.36 ground / 6.46 air from I_pf(2); final margin >= 9.8099.
+- 15:10 cost diagnosis: the push lemmas chased vertical face edges (vertex x) and quad diagonal seams down to 1/32 x
+  0.04 cells.  Fixes: prover splits first at ring-vertex coordinates (untrusted heuristic); engine gets an optional
+  SEAM SPLIT for axis-aligned horizontal rays (enumerate the horizontal cross coordinate, partition the height at the
+  sign changes of every edge expression; any partition is sound; default off, so Phase 3 certificates check unchanged,
+  re-checked cert7/mount_v6g_w1 and cert8 t53 with the new engine: PROVED as before).  Leaf token M = seam-split leaf.
+- 15:20 REAL CRACK (lemma counterexample, confirmed in pmcore.so itself via model/src/cworld.c, a world loader that
+  needs no recording): airborne Mario at (-330.8298034667969, 25.001155853271484, 14.0) is not moved by the final
+  pushes although face (-331,20)-(-314,20) is 6.0 away: the +z push ray at height y+1 = 26.00116 passes through the
+  quad's diagonal seam (x = -331 + 17 (h-25)/100) and both triangle tests fail.  So push2 J -> I_pf(2) is FALSE in the
+  air; the airborne invariant is J(3) -> J(3) (cracks leave Mario unmoved, inside J).  Grounded pushes (y = 25.0) show
+  no crack (the height is one binary32 value, the cross coordinate is enumerated exactly).
+- 15:30 real entry re-created in the emulator (boxreal t1..t3 + rec_entry, copies in model/emu/ on :290): entry1,
+  151 frames, validate.py free 151/151 bit-exact; riding at (-281.833, 36.7, -8.674) as in boxreal.  ice_resp
+  re-recorded: 406/406 bit-exact.
+- 15:40 differential test of the Phase 4 engine vs pmcore.so (model/gen_vec4.py + src/test_diff4.cpp, no recording
+  needed): 4,000 vectors, both engine modes: 8,000 singleton cells bit-exact, 2,000 widened cells contained, 0 unsound.
+- 15:45 west-corner tip (x -381.95..-381.70, z -30.7..-29.36, grounded): the prover's push tile t01 timed out there
+  (interval correlation loss: two z-pushes pin z near the vertex z = -30, where the -x ray meets the vertical edge);
+  concrete scan of 90,112,000 points in pmcore.so: 0 outside I_pf(2) (evidence, not proof).
+- 16:00 CEGAR: mvJ_a1 (airborne move J(3) -> J(3)) is FALSE, concrete in pmcore.so: from (-373.6875, 25, -51.5), margin
+  3.01, curSpeed 4 at 44 deg -> candidate (-370.909, -54.378), margin 2.66.  Cause (decomp): the yaw +-35 overlap tests
+  never push; the code keeps the copy of the test that did not hit (7BB60.c:720-731), so only both-hit vetoes the
+  move.  MODEL.md corrected.  The airborne invariant is open (the final pushes are the only restoring step and they
+  have real cracks in the air).  Switched to the grounded chain I_pf(2) -> J(3) -> I_pf(2) (families move_a0, push2_a0).
+- 16:10 Ice: along the recorded path the stick is read on frames 20..121, not on 122..125; 43,087 distinct states after
+  frame 120 (all s8 sticks); the different-sticks closure would be ~1.0e9 core steps (not run).  Follow bound
+  (laki_bound.py, exact): 36.325 at margin 9.1, 40.255 at margin 3.0 (clip needs 39.05).
+- 16:45 stopped.  checker4: 169 certificates PROVED, 0 rejected (push2_a0 22/24, move_a0 124/192, push2_a1 23/24);
+  whole grounded frame proved on 9 of 24 tiles; grounded chain OPEN (70 missing, none failed: timeouts at the vertex
+  tips, one abort from interval overflow at denormal speeds).  Differential test 20,000 vectors: 0 unsound.  Negative
+  tests: 4 corrupted certificates rejected.  Manifest: verbatim.inc re-extracted identical.  Xvfb :290 (own PID 29068)
+  stopped, /dev/shm/pmcore4 removed; model/ is 41 MB.

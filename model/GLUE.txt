@@ -1,0 +1,8 @@
+I_pf(2.0) subset J(3.0): True
+J(3.0) subset I_pf(2.0): False (expected False: grounded frames shrink the region)
+push2_a0  checked PROVED: 22 of 24
+move_a0   checked PROVED: 124 of 192
+push2_a1  checked PROVED: 23 of 24
+certificates PROVED 169 of 240 (368530 leaves)
+not (yet) proved: push2_a0_t01 push2_a0_t51 move_a0_p0_t11 move_a0_p0_t20 move_a0_p0_t30 move_a0_p0_t41 move_a0_p0_t42 move_a0_p0_t43 move_a0_p0_t50 move_a0_p0_t51 move_a0_p0_t52 move_a0_p0_t53 move_a0_p1_t42 move_a0_p1_t43 move_a0_p1_t50 move_a0_p1_t51 move_a0_p1_t52 move_a0_p1_t53 move_a0_p2_t41 move_a0_p2_t42 move_a0_p2_t43 move_a0_p2_t50 move_a0_p2_t51 move_a0_p2_t52 move_a0_p2_t53 move_a0_p3_t12 move_a0_p3_t23 move_a0_p3_t40 move_a0_p3_t41 move_a0_p3_t42 move_a0_p3_t43 move_a0_p3_t50 move_a0_p3_t51 move_a0_p3_t52 move_a0_p3_t53 move_a0_p4_t12 move_a0_p4_t23 move_a0_p4_t41 move_a0_p4_t42 move_a0_p4_t43 move_a0_p4_t50 move_a0_p4_t51 move_a0_p4_t52 move_a0_p4_t53 move_a0_p5_t01 move_a0_p5_t41 move_a0_p5_t42 move_a0_p5_t43 move_a0_p5_t50 move_a0_p5_t51 move_a0_p5_t52 move_a0_p5_t53 move_a0_p6_t01 move_a0_p6_t10 move_a0_p6_t12 move_a0_p6_t41 move_a0_p6_t42 move_a0_p6_t43 move_a0_p6_t50 move_a0_p6_t51 ...
+GROUNDED CHAIN OPEN (70 certificates missing)

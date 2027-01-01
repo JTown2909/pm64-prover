@@ -262,6 +262,53 @@ static s32 test_ray_colliders_set(s32 ignoreFlags, F startX, F startY, F startZ,
 }
 bool gUseVerbatimRayColliders = false;
 bool gRayEnum = true; long gRayEnumMax = 1024;
+// ---- Phase 4: seam split for axis-aligned horizontal rays (default OFF: Phase 3 certificates check unchanged).
+// For a ray with dirY == 0 and dirZ == +-0 (or dirX == +-0), every edge test of test_ray_triangle_horizontal depends
+// on the two cross coordinates only (the along-ray coordinate is multiplied by the zero direction component).  When
+// gSeamSplit is on and the horizontal cross coordinate takes at most gSeamMaxX binary32 values, the oracle takes one
+// of them (exact), and the height interval is PARTITIONED at the points where some triangle's edge expression changes
+// sign (computed by a float replica of the edge expression, by bisection: it is monotone in the height).  Any
+// partition of the input is sound; the cut points only decide how precise the pieces are (pieces on one side of
+// every cut decide every edge test, so a ray on a quad's diagonal seam is no longer split into a spurious
+// "both triangles missed" outcome).
+bool gSeamSplit = false; long gSeamMaxX = 2048; long gSeamPieces = 0;
+struct TriBox { float x0, x1, y0, y1, z0, z1; };
+static std::vector<TriBox> sTriBox;
+static void seam_init() {
+    if (!sTriBox.empty()) return;
+    for (auto& t : sTri) {
+        TriBox b{1e30f, -1e30f, 1e30f, -1e30f, 1e30f, -1e30f};
+        for (Vec3f* v : {t.v1, t.v2, t.v3}) { b.x0 = std::min(b.x0, v->x); b.x1 = std::max(b.x1, v->x); b.y0 = std::min(b.y0, v->y);
+            b.y1 = std::max(b.y1, v->y); b.z0 = std::min(b.z0, v->z); b.z1 = std::max(b.z1, v->z); }
+        sTriBox.push_back(b);
+    }
+}
+// float replica of one edge expression of test_ray_triangle_horizontal (collision.c), same operation order
+static float edge_expr(float sx, float sy, float sz, const Vec3f* v, const Vec3f& e, float dX, float dZ) {
+    volatile float a = sx - v->x, b = -e.y * dZ, c = a * b;
+    volatile float d = sy - v->y, f1 = e.x * dZ, f2 = e.z * dX, f = f1 - f2, g = d * f;
+    volatile float h = sz - v->z, k = e.y * dX, m = h * k;
+    volatile float r1 = c + g, r = r1 + m; return r;
+}
+static float fnext(float v) { return std::nextafter(v, INFINITY); }
+// cut points in [lo, hi] (values v with a sign class change between prev(v) and v) of a monotone float function
+template <class Fn> static void add_cuts(Fn fn, float lo, float hi, std::vector<float>& cuts) {
+    auto cls = [&](float y) { float r = fn(y); return r < 0 ? 0 : (r == 0 ? 1 : 2); };
+    int clo = cls(lo), chi = cls(hi);
+    if (clo == chi) return;
+    bool inc = chi > clo;
+    for (int target = 1; target <= 2; target++) {   // first y whose class reaches target (inc) or drops below 2-target+... (dec)
+        float a = lo, b = hi;
+        auto reached = [&](float y) { int c = cls(y); return inc ? c >= target : c <= 2 - target; };
+        if (reached(a) || !reached(b)) continue;
+        // invariant: !reached(a), reached(b); bisect on the binary32 ordering
+        for (int it = 0; it < 80 && fnext(a) < b; it++) {
+            float m = (float)(((double)a + b) * 0.5); if (!(m > a && m < b)) m = fnext(a);
+            if (reached(m)) b = m; else a = m;
+        }
+        cuts.push_back(b);
+    }
+}
 static long fkey(float v) { int32_t i; memcpy(&i, &v, 4); return i < 0 ? -(long)(i & 0x7FFFFFFF) : (long)i; }
 static long fcount_f(const F& f) { if (f.lo < 0.0f && f.hi >= 0.0f) return 0; return fkey(f.hi) - fkey(f.lo) + 1; }   // 0: crosses zero (not enumerated)
 static float fnth(const F& f, long k) { long b = fkey(f.lo) + k; int32_t i = b < 0 ? (int32_t)((-b) | 0x80000000L) : (int32_t)b; float v; memcpy(&v, &i, 4); return v; }
@@ -283,6 +330,36 @@ s32 test_ray_colliders(s32 ig, F sx, F sy, F sz, F dx, F dy, F dz, F* hX, F* hY,
             if (n1 > 0 && n2 > 0 && n1 * n2 > 1 && n1 * n2 <= gRayEnumMax) {
                 long k = gOracle->choose((int)(n1 * n2));
                 c1 = F(fnth(c1, k % n1)); c2 = F(fnth(c2, k / n1));
+            } else if (gSeamSplit && n2 > 0 && n2 <= gSeamMaxX) {
+                seam_init();
+                if (n2 > 1) c2 = F(fnth(c2, gOracle->choose((int)n2)));
+                // cut points of the height interval for every triangle the ray could reach
+                float d = alongX ? dx.lo : dz.lo;   // +-1-ish (single-valued on these rays)
+                if (!(alongX ? dx.single() : dz.single())) throw Imprecise("seam split: direction not single");
+                float cx = alongX ? 0.f : c2.lo, cz = alongX ? c2.lo : 0.f;
+                float a0 = alongX ? ex.lo : ez.lo, a1 = alongX ? ex.hi : ez.hi;   // along-ray coordinate range
+                float L = in[3].hi;
+                float r0 = d > 0 ? a0 : a0 - L * (-d) - 1.0f, r1 = d > 0 ? a1 + L * d + 1.0f : a1;
+                std::vector<float> cuts;
+                for (size_t t = 0; t < sTri.size(); t++) {
+                    const TriBox& b = sTriBox[t]; ColliderTriangle& T = sTri[t];
+                    if (T.normal.y != 0.0f && T.normal.x == 0.0f && T.normal.z == 0.0f) continue;
+                    if (b.y1 < c1.lo || b.y0 > c1.hi) continue;
+                    if (alongX) { if (b.z1 < cz || b.z0 > cz || b.x1 < r0 || b.x0 > r1) continue; }
+                    else { if (b.x1 < cx || b.x0 > cx || b.z1 < r0 || b.z0 > r1) continue; }
+                    float dX = alongX ? d : 0.0f, dZ = alongX ? 0.0f : d;
+                    const Vec3f* vs[3] = {T.v1, T.v2, T.v3}; const Vec3f* es[3] = {&T.e13, &T.e21, &T.e32};
+                    for (int q = 0; q < 3; q++) {
+                        float sxv = alongX ? a0 : cx, szv = alongX ? cz : a0;   // along-ray coordinate: multiplied by 0
+                        add_cuts([&](float y) { return edge_expr(sxv, y, szv, vs[q], *es[q], dX, dZ); }, c1.lo, c1.hi, cuts);
+                    }
+                }
+                std::sort(cuts.begin(), cuts.end()); cuts.erase(std::unique(cuts.begin(), cuts.end()), cuts.end());
+                std::vector<F> pieces; float lo = c1.lo;
+                for (float v : cuts) if (v > lo && v <= c1.hi) { pieces.push_back(F(lo, std::nextafter(v, -INFINITY))); lo = v; }
+                pieces.push_back(F(lo, c1.hi));
+                gSeamPieces += pieces.size();
+                c1 = pieces[pieces.size() > 1 ? gOracle->choose((int)pieces.size()) : 0];
             }
         }
         s32 r = gUseVerbatimRayColliders ? test_ray_colliders__v(ig, ex, ey, ez, dx, dy, dz, &v[0], &v[1], &v[2], &v[3], &v[4], &v[5], &v[6])
